@@ -17,5 +17,5 @@ jobs:
           feed_list: "https://github.com/VertigoFromOuterSpace/VertigoFromOuterSpace/commits/main.atom"
           max_post_count: 5
           template: "- $date: $title<br>"
-          date_format: "yyyy-MM-dd HH:mm"
+          date_format: "yyyy-mm-dd HH:MM"
           enable_keepalive: true
