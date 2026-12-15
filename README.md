@@ -26,11 +26,11 @@ echo  ╚═══════════════════════�
 <td valign="top" width="50%">
 
 ### `> whoami`
-Analista de Cibersegurança e pesquisador de IA com foco em engenharia reversa de malware e exploração de vulnerabilidades em modelos de linguagem (LLMs). Atualmente desenvolvendo ferramentas de automação para análise de ameaças.
+Cybersecurity analyst and AI researcher focused on malware reverse engineering and exploiting vulnerabilities in large language models (LLMs). Currently building automation tools for threat analysis.
 
 ### `> ls -l /dev/skills`
-- **Segurança Ofensiva:** pentesting (Web/Redes), análise de malware, engenharia social.
-- **Inteligência Artificial:** injeção ,fine-tuning de LLMs, detecção de anomalias, AI Safety.
+- **Offensive Security:** pentesting (Web/Networks), malware analysis, social engineering.
+- **Artificial Intelligence:** injection, LLM fine-tuning, anomaly detection, AI Safety.
 - **Core Stack:** `Python` `Web` `SQL` `AI injection`
 
 ### `> catimg ~/Pictures/Fosint.png`
@@ -40,7 +40,7 @@ Analista de Cibersegurança e pesquisador de IA com foco em engenharia reversa d
 <td valign="top" width="50%">
 
 ### `> cat /etc/links`
-- **[s̶o̸b̵r̶e̶ ̸m̷i̵m̵](https://VertigoFromOuterSpace.github.io/vertigo.github.io)**
+- **[a̶b̸o̵u̷t̶ ̸m̷e̵](https://VertigoFromOuterSpace.github.io/vertigo.github.io)**
 
 ### `> tail -f /var/log/activity.log`
 <div>
@@ -48,15 +48,15 @@ Analista de Cibersegurança e pesquisador de IA com foco em engenharia reversa d
 </div>
 
 ### `> ls -l /home/projects`
-- **[DSDamageReduction]** - Calculadora de dano para DS3.
-- **[DarkSoulsBuddy]** - Assistente fofo no canto da tela customizável.
-- **[IOC]** - Ferramenta web para análise de IOCs.
-- **[LLM-Playground}** - Testar suas habilidades de prompt injection.
+- **[DSDamageReduction]** - Damage calculator for DS3.
+- **[DarkSoulsBuddy]** - Customizable cute assistant in the corner of your screen.
+- **[IOC]** - Web tool for IOC analysis.
+- **[LLM-Playground}** - Test your prompt injection skills.
 
 
 <p align="right">
   <a href="https://github.com/VertigoFromOuterSpace?tab=repositories">
-    <img src="https://img.shields.io/badge/...e%20outros%20processos%20rodando%20em%20background%2E-0D1117?style=flat&logoColor=white&color=0D1117&labelColor=0D1117&textColor=ff0000" alt="...e outros processos rodando em background."/>
+    <img src="https://img.shields.io/badge/...e%20outros%20processos%20rodando%20em%20background%2E-0D1117?style=flat&logoColor=white&color=0D1117&labelColor=0D1117&textColor=ff0000" alt="...and other processes running in background."/>
   </a>
 </p>
 
