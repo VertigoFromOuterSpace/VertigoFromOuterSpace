@@ -56,7 +56,7 @@ Cybersecurity analyst and AI researcher focused on malware reverse engineering a
 
 <p align="right">
   <a href="https://github.com/VertigoFromOuterSpace?tab=repositories">
-    <img src="https://img.shields.io/badge/...e%20outros%20processos%20rodando%20em%20background%2E-0D1117?style=flat&logoColor=white&color=0D1117&labelColor=0D1117&textColor=ff0000" alt="...and other processes running in background."/>
+    <img src="https://img.shields.io/badge/...and%20other%20processes%20running%20in%20background%2E-0D1117?style=flat&logoColor=white&color=0D1117&labelColor=0D1117&textColor=ff0000" alt="...and other processes running in background."/>
   </a>
 </p>
 
